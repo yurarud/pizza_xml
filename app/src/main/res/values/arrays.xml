@@ -1,0 +1,7 @@
+<resources>
+    <string-array name="pizza_sizes">
+        <item>Мала (25 см)</item>
+        <item>Середня (30 см)</item>
+        <item>Велика (35 см)</item>
+    </string-array>
+</resources>

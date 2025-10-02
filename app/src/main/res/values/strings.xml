@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Pizza (XML)</string>
+    <string name="title">Розрахунок вартості піци</string>
+    <string name="size_label">Розмір</string>
+    <string name="toppings_label">Топінги</string>
+    <string name="delivery_label">Доставка</string>
+    <string name="delivery_switch">Потрібна доставка</string>
+    <string name="calc">Розрахувати</string>
+    <string name="price">Вартість: %1$.2f грн</string>
+
+    <!-- toppings -->
+    <string name="cheese">Сир</string>
+    <string name="pepperoni">Пепероні</string>
+    <string name="mushrooms">Гриби</string>
+    <string name="olives">Оливки</string>
+</resources>
